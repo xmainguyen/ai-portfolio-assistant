@@ -1,0 +1,9 @@
+# .gitignore
+# Prevents sensitive data and large, generated files from being uploaded to GitHub.
+.env
+vector_db/
+__pycache__/
+*.pyc
+.ipynb_checkpoints
+.streamlit/
+my_resume.pdf
